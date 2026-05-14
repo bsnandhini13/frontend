@@ -8,6 +8,9 @@ import Header from './components/Header'
 import ProtectedRoute from './components/ProtectedRoute'
 import CreateStudentPage from './components/CreateStudentPage'
 import EditStudentPage from './components/EditStudentPage'
+import AiChatPage from './components/AiChatPage'
+import ChatPage from './components/ChatPage'
+import StreamChatPage from './components/StreamChatPage'
 export default function App() {
   return (
     <div className="sma-app">
@@ -36,6 +39,11 @@ export default function App() {
         <Route path="/students/:id/edit" element={
           <ProtectedRoute><EditStudentPage /></ProtectedRoute>
         } />
+        <Route path="/ai" element={
+          <ProtectedRoute><ChatPage /></ProtectedRoute>
+        } />
+        <Route path="/ai/stream" element={<ProtectedRoute><StreamChatPage /></ProtectedRoute>} />
+        
         <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>
     </div>

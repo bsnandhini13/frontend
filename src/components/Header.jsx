@@ -26,6 +26,10 @@ export default function Header() {
           Sign Out
         </button>
       </nav>
+      <NavLink to="/ai" className="sma-ai-link">
+        AI Assistant
+      </NavLink>
+      <Link to="/ai/stream" className="sma-nav-link">AI Chat (Stream)</Link>
     </header>
   )
 }
